@@ -1,0 +1,25 @@
+GET http://localhost:3000/notes
+###
+POSt http://localhost:3000/notes
+Content-Type : application/json
+
+{
+    "note" : "C++"
+}
+
+####
+PUT http://localhost:3000/notes
+Content-Type : application/json
+
+{
+    "note" : "C++",
+    "notes2" : "HTML"
+
+}
+#########3
+DELETE  http://localhost:3000/notes
+Content-Type : application/json
+
+{
+    "note" :"C++"
+}

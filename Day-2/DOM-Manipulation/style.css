@@ -1,0 +1,67 @@
+* {
+    padding: 0%;
+    margin: 0%;
+}
+
+.todo-container {
+    background-color: #aeb9f0;
+    height: 100vh;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+h2 {
+    font-size: 40px;
+    font-family: "Bree Serif";
+}
+
+input {
+
+    height: 30px;
+    width: 300px;
+    padding: 10px;
+    margin-top: 15px;
+    border-radius: 5px;
+    background-color: transparent;
+
+}
+
+button {
+    color: #e3e3e3;
+    background-color: blueviolet;
+    height: 40px;
+    width: 50px;
+    border: 0px;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 5px;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+li {
+    font-family: 'Times New Roman';
+    background-color: rgb(214, 223, 255);
+    padding: 10px;
+    width: 500px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px;
+    border-radius: 5px;
+}
+
+.delete-btn {
+    background-color: rgb(223, 102, 102);
+    width: 60px;
+
+
+}

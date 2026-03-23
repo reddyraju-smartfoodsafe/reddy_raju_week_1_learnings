@@ -1,0 +1,14 @@
+GET http://localhost:3000/notes
+#####
+POST http://localhost:3000/notes
+Content-Type: application/json
+
+{"data":{ "note": "Buy groceries", "category": "Personal", "priority": "High", "status": "pending" }}
+
+####
+PUT http://localhost:3000/notes/69bd1618359a17a396f48a50
+Content-Type: application/json
+
+{
+    "note":"Hi Raju"
+}
